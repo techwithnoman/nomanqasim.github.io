@@ -811,7 +811,37 @@ p { text-wrap: pretty; }
   grid-template-columns: 1fr 1fr;
   min-height: 420px;
 }
-.project-card--featured + .project-card--featured { margin-top: 1rem; }
+
+/* Compact project cards: two per row, image on top */
+.project-card--compact {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.project-card--compact .project-media {
+  flex: none;
+  min-height: 0;
+  aspect-ratio: 2 / 1;
+}
+.project-card--compact .project-body {
+  flex: 1;
+  justify-content: flex-start;
+  padding: 1.1rem;
+}
+.project-card--compact .project-kicker { font-size: 0.6rem; }
+.project-card--compact .project-body h3 {
+  font-size: clamp(1.15rem, 1.7vw, 1.4rem);
+  margin: 0.3rem 0 0.45rem;
+}
+.project-card--compact .project-body > p { font-size: 0.8rem; line-height: 1.55; }
+.project-card--compact .chip-row { margin-top: 0.7rem; }
+.project-card--compact .project-body .chip { font-size: 0.62rem; padding: 0.22rem 0.5rem; }
+.project-card--compact .project-actions {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  gap: 0.55rem 0.7rem;
+}
+.project-card--compact .project-note { font-size: 0.62rem; }
 
 .project-media {
   position: relative;
