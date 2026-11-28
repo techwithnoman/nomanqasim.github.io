@@ -17,6 +17,7 @@ assets/
     og-image.png           Social sharing image
     favicon.svg            Browser icon
     tallyreel-cover.svg    TallyReel project cover art
+    zeeshan-dental-cover.jpg  Zeeshan Dental project cover
     tech-visual.svg        Hero tech illustration (laptop with code)
 README.md
 ```
@@ -112,6 +113,8 @@ The direct email link below the form remains available as a fallback.
 
 - The TallyReel entry is described honestly as **product exploration and AI output
   evaluation**, matching your brief — not as a project you developed.
+- Zeeshan Dental is presented as a live frontend build made with HTML, CSS, JavaScript,
+  React and Vite.
 - Your CV is already included, and the hero uses a custom tech illustration. Project links and social URLs are wired up.
 - Reduced-motion preferences, keyboard focus styles and labels are included.
 - All links open in a new tab where appropriate (`rel="noopener"`).
