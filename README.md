@@ -1,6 +1,6 @@
 # M Noman Qasim — Portfolio Website
 
-A dark, premium single-page portfolio built with plain **HTML, CSS and JavaScript**.
+A premium single-page portfolio with **dark and light themes**, built with plain **HTML, CSS and JavaScript**.
 No frameworks, no build step — ready for GitHub Pages, Netlify or any static host.
 
 ## Files
@@ -11,7 +11,7 @@ thank-you.html             Optional standalone confirmation page (not used by th
 netlify.toml               Netlify settings (publish root + security headers)
 assets/
   styles.css               All styling and responsive rules
-  app.js                   Nav, animations, scroll progress, form logic
+  app.js                   Nav, theme toggle, animations, scroll progress, form logic
   M-Noman-Qasim-CV.pdf     Downloadable CV
   images/
     og-image.png           Social sharing image
@@ -57,8 +57,14 @@ click **Send message**, then choose WhatsApp or Gmail.
 | Skills and learning list | `index.html` — `#skills` |
 | Email / WhatsApp / social links | `index.html` — contact + footer |
 | Colours and typography | `assets/styles.css` — `:root` variables |
+| Light / dark theme | Navbar theme button; colours in `assets/styles.css` — `:root` and `html[data-theme="light"]` |
 | CV download | Replace `assets/M-Noman-Qasim-CV.pdf` (keep the same filename) |
 | Social sharing image | Replace `assets/images/og-image.png` |
+
+The **theme button** sits in the navbar next to *Let's talk* (and stays visible on mobile).
+It remembers the visitor's choice in `localStorage` under `nq-theme` and falls back to the
+system preference on the first visit. The saved theme is applied by a small inline script
+before the stylesheet loads, so there is no flash of the wrong theme.
 
 Contact details currently used:
 

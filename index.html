@@ -6,7 +6,25 @@
   <title>M Noman Qasim — Frontend Developer &amp; AI Enthusiast</title>
   <meta name="description" content="Portfolio of M Noman Qasim — a frontend developer from Pakistan building modern, responsive websites and exploring AI-powered solutions.">
   <meta name="author" content="M Noman Qasim">
-  <meta name="theme-color" content="#0B0F0E">
+  <meta name="theme-color" content="#0B0F0E" id="metaThemeColor">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    (function () {
+      var theme = "dark";
+      try {
+        var saved = localStorage.getItem("nq-theme");
+        if (saved === "light" || saved === "dark") {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          theme = "light";
+        }
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.style.colorScheme = theme;
+      var meta = document.getElementById("metaThemeColor");
+      if (meta) meta.setAttribute("content", theme === "light" ? "#F5F8F4" : "#0B0F0E");
+    })();
+  </script>
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="M Noman Qasim — Frontend Developer &amp; AI Enthusiast">
@@ -19,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/styles.css?v=6">
+  <link rel="stylesheet" href="assets/styles.css?v=7">
   <script>document.documentElement.classList.remove('no-js');</script>
 
   <script type="application/ld+json">
@@ -67,6 +85,8 @@
       <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
       <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
       <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A8.6 8.6 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
     </defs>
   </svg>
 
@@ -88,6 +108,10 @@
       </nav>
 
       <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
+          <svg class="icon theme-icon theme-icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon theme-icon theme-icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
         <a class="btn btn--accent btn--sm header-cta" href="#contact">
           Let's talk
           <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
@@ -589,6 +613,6 @@
     <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
   </button>
 
-  <script src="assets/app.js?v=6"></script>
+  <script src="assets/app.js?v=7"></script>
 </body>
 </html>
