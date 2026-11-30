@@ -594,7 +594,7 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
   display: flex;
   justify-content: center;
   align-items: center;
-  width: min(100%, 220px);
+  width: min(100%, 280px);
   margin-inline: auto;
 }
 
