@@ -28,7 +28,8 @@ The hero uses a custom **tech illustration** instead of a photo:
 **`assets/images/tech-visual.svg`** — a dark laptop with glowing code, circuit lines and
 floating developer icons.
 
-- Desktop: a large rounded card in the hero's right column.
+- Desktop and tablet: a **220px circular avatar** centred in the hero's right column, with the
+  "Open to work" badge and "Currently learning" card tucked around its edges.
 - Phones (640 px and below): a **compact 100px circular badge** in the same flex row as the
   name, vertically centred with it.
 
