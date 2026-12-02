@@ -29,7 +29,7 @@ The hero uses a custom **tech illustration** instead of a photo:
 floating developer icons.
 
 - Desktop and tablet: a **280px circular avatar** centred in the hero's right column, with the
-  "Open to work" badge and "Currently learning" card tucked around its edges.
+  "Open to work" badge and "Currently building" card tucked around its edges.
 - Phones (640 px and below): a **compact 100px circular badge** in the same flex row as the
   name, vertically centred with it.
 
@@ -53,9 +53,9 @@ click **Send message**, then choose WhatsApp or Gmail.
 | Content | Where |
 | --- | --- |
 | Name, role, intro | `index.html` — hero section |
-| About text, interests, journey | `index.html` — `#about` |
+| About text, interests, current work | `index.html` — `#about` |
 | Projects | `index.html` — `#projects` |
-| Skills and learning list | `index.html` — `#skills` |
+| Skills | `index.html` — `#skills` |
 | Email / WhatsApp / social links | `index.html` — contact + footer |
 | Colours and typography | `assets/styles.css` — `:root` variables |
 | Light / dark theme | Navbar theme button; colours in `assets/styles.css` — `:root` and `html[data-theme="light"]` |

@@ -782,28 +782,6 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
 }
 .tick .icon { width: 11px; height: 11px; stroke-width: 2.6; }
 
-.journey { margin-top: 2.1rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
-.journey-title {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 1rem;
-}
-.journey-list { display: grid; gap: 0.95rem; }
-.journey-list li { display: flex; gap: 0.9rem; }
-.journey-step {
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  color: var(--accent);
-  padding-top: 0.18rem;
-  min-width: 22px;
-}
-.journey-list strong { display: block; font-size: 0.9rem; font-weight: 600; }
-.journey-list p { color: var(--muted); font-size: 0.83rem; line-height: 1.55; margin-top: 0.08rem; }
-
 .facts-card {
   position: relative;
   overflow: hidden;
@@ -872,7 +850,7 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
   color: var(--muted);
   margin-bottom: 0.7rem;
 }
-.facts-learning .chip { font-size: 0.72rem; padding: 0.28rem 0.58rem; }
+.facts-learning .facts-current { font-size: 0.84rem; line-height: 1.6; color: var(--muted); }
 
 .facts-goal {
   display: flex;
@@ -1073,32 +1051,6 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
 .skill-icon .icon { width: 18px; height: 18px; }
 .skill-card h3 { font-size: 0.98rem; letter-spacing: -0.01em; }
 .skill-card .chip { font-size: 0.73rem; padding: 0.3rem 0.6rem; }
-
-.learning-band {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  align-items: center;
-  gap: 1.5rem 2.5rem;
-  margin-top: 1rem;
-  padding: clamp(1.4rem, 3vw, 2rem);
-  border: 1px solid var(--line-2);
-  border-radius: var(--radius-lg);
-  background:
-    radial-gradient(100% 120% at 100% 0%, rgba(34, 197, 94, 0.1), transparent 60%),
-    var(--surface);
-}
-.learning-copy h3 { font-size: 1.15rem; margin: 0.15rem 0 0.4rem; }
-.learning-copy p { font-size: 0.83rem; line-height: 1.6; color: var(--muted); }
-.learning-copy .facts-label { margin-bottom: 0.55rem; }
-
-.chip-row--lg { gap: 0.5rem; }
-.chip-row--lg .chip {
-  font-size: 0.78rem;
-  padding: 0.38rem 0.72rem;
-  color: var(--text);
-  border-color: rgba(34, 197, 94, 0.22);
-  background: rgba(34, 197, 94, 0.07);
-}
 
 /* ---------- Contact ---------- */
 .contact { position: relative; overflow: hidden; }
@@ -1420,10 +1372,6 @@ html[data-theme="light"] .site-header {
   .contact-grid { grid-template-columns: 1fr; gap: 2.6rem; }
   .contact-copy { max-width: 640px; }
   .contact-card { max-width: 620px; }
-}
-
-@media (max-width: 820px) {
-  .learning-band { grid-template-columns: 1fr; gap: 1.2rem; }
 }
 
 @media (max-width: 720px) {
