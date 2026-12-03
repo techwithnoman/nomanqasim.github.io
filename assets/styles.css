@@ -657,48 +657,6 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
   white-space: nowrap;
 }
 
-.float-card {
-  position: absolute;
-  z-index: 2;
-  left: -22px;
-  bottom: 2px;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.42rem 0.62rem;
-  border-radius: 11px;
-  border: 1px solid var(--line-2);
-  background: var(--glass-bg-2);
-  backdrop-filter: blur(10px);
-  box-shadow: var(--float-shadow);
-  animation: float 6.5s ease-in-out infinite;
-}
-.float-icon {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  display: grid;
-  place-items: center;
-  background: var(--accent-soft);
-  color: var(--accent);
-  flex: none;
-}
-.float-icon .icon { width: 14px; height: 14px; }
-.float-card small {
-  display: block;
-  font-family: var(--mono);
-  font-size: 0.52rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.float-card strong { display: block; font-size: 0.7rem; font-weight: 600; margin-top: 0.05rem; white-space: nowrap; }
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
-}
-
 /* ---------- Marquee ---------- */
 .marquee {
   overflow: hidden;
