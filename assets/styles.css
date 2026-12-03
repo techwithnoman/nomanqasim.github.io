@@ -777,6 +777,11 @@ html[data-theme="light"] .theme-icon--moon { display: block; }
     var(--surface);
   box-shadow: var(--shadow);
 }
+
+/* Lift the quick-facts card slightly on the two-column desktop layout */
+@media (min-width: 981px) {
+  .facts-card { transform: translateY(-1.5rem); }
+}
 .facts-card::before {
   content: "";
   position: absolute;
